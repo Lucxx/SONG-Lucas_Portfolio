@@ -1247,3 +1247,308 @@ body::before {
     object-fit: cover;
     object-position: top left;
 }
+
+/* ==========================================================
+   Veilles technologiques
+   ========================================================== */
+.veille-intro {
+    max-width: 70ch;
+    margin: -0.6rem 0 2.2rem;
+    color: var(--muted);
+}
+
+.veilles-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    counter-reset: veille;
+}
+
+.veille-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 32px 28px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    cursor: pointer;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.veille-card::before {
+    counter-increment: veille;
+    content: "V — " counter(veille, decimal-leading-zero);
+    display: block;
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.16em;
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+.veille-card:hover,
+.veille-card:focus-within {
+    border-color: var(--accent);
+    box-shadow: 0 0 30px var(--glow);
+}
+
+.veille-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+.veille-question {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 1.35rem;
+    line-height: 1.3;
+    color: var(--ink);
+    margin-bottom: 22px;
+}
+
+.veille-sources-title {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 8px;
+}
+
+.veille-sources {
+    list-style: none;
+    flex-grow: 1;
+    margin-bottom: 22px;
+}
+
+.veille-sources li {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 8px 0;
+    border-top: 1px solid var(--line);
+    font-size: 0.88rem;
+}
+
+.veille-sources a {
+    color: var(--ink);
+    text-underline-offset: 4px;
+    text-decoration-color: var(--rule);
+}
+
+.veille-sources a:hover {
+    color: var(--accent);
+    text-decoration-color: var(--accent);
+}
+
+.veille-sources span {
+    flex-shrink: 0;
+    color: var(--muted);
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+.veille-card .project-tags {
+    margin-bottom: 22px;
+}
+
+.veille-open {
+    align-self: flex-start;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* Fenêtre de détail */
+.veille-dialog {
+    width: min(820px, 94vw);
+    max-height: 90vh;
+    margin: auto;
+    padding: 0;
+    color: var(--ink);
+    background: var(--panel-solid);
+    border: 1px solid var(--rule);
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.veille-dialog[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+.veille-dialog::backdrop {
+    background: rgba(3, 5, 20, 0.8);
+}
+
+.veille-dialog-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 18px;
+    border-bottom: 1px solid var(--line);
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+}
+
+.veille-dialog-body {
+    padding: 28px 32px 34px;
+    overflow-y: auto;
+}
+
+.veille-dialog-body h3 {
+    font-size: clamp(1.9rem, 3vw, 2.6rem);
+    margin-bottom: 8px;
+}
+
+.veille-dialog-body h4 {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 26px 0 12px;
+}
+
+.veille-points,
+.veille-source-list {
+    list-style: none;
+}
+
+.veille-points li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+    color: var(--muted);
+}
+
+.veille-points li strong {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.veille-points li::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 0.65em;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 8px var(--accent);
+}
+
+.veille-conclusion {
+    margin-top: 24px;
+    padding: 4px 22px 18px;
+    border-left: 2px solid var(--accent);
+    background: var(--panel);
+    border-radius: 0 14px 14px 0;
+}
+
+.veille-conclusion p {
+    font-size: 0.95rem;
+    color: var(--ink);
+}
+
+.veille-conclusion .veille-link {
+    margin-top: 10px;
+    font-size: 0.88rem;
+    color: var(--muted);
+}
+
+.veille-source-list li {
+    padding: 9px 0;
+    border-top: 1px solid var(--line);
+    font-size: 0.86rem;
+    color: var(--muted);
+}
+
+.veille-source-list a {
+    color: var(--ink);
+    text-underline-offset: 4px;
+    text-decoration-color: var(--rule);
+}
+
+.veille-source-list a:hover {
+    color: var(--accent);
+    text-decoration-color: var(--accent);
+}
+
+.src-type {
+    display: inline-block;
+    margin-right: 10px;
+    padding: 1px 10px;
+    font-size: 0.72rem;
+    color: var(--cyan);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+}
+
+@media (max-width: 1024px) {
+    .veilles-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+    .veille-dialog-body { padding: 22px 18px 28px; }
+    .veille-sources li { flex-direction: column; gap: 2px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .veille-card { transition: none; }
+}
+
+
+/* Veilles : chiffres à retenir */
+.veille-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.veille-stats > div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 16px 18px;
+    background: var(--panel-solid);
+}
+
+.veille-stats strong {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 2.1rem;
+    line-height: 1;
+    color: var(--accent);
+}
+
+.veille-stats span {
+    font-size: 0.84rem;
+    color: var(--muted);
+    line-height: 1.4;
+}
+
+.veille-stats em {
+    font-family: var(--mono);
+    font-style: normal;
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--cyan);
+}
+
+@media (max-width: 560px) {
+    .veille-stats { grid-template-columns: 1fr; }
+}

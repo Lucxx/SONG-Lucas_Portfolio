@@ -20,6 +20,7 @@
         <a href="#stage">Stage</a>
         <a href="#projets">Projets</a>
         <a href="#competences-bts">Compétences BTS</a>
+        <a href="#veilles">Veilles</a>
         <a href="#contact">Contact</a>
     </nav>
 
@@ -549,6 +550,154 @@
     </div>
 </section>
 
+<section id="veilles" class="section">
+    <p class="section-label">Veille informationnelle</p>
+    <h2>Veilles technologiques</h2>
+
+    <p class="veille-intro">
+        Deux sujets que je suis régulièrement. Pour chacun : la problématique, des sources officielles
+        (Google, Apple, Microsoft, NIST, CNIL) et, au clic, les chiffres et l’essentiel à retenir.
+    </p>
+
+    <div class="veilles-grid">
+
+        <article class="veille-card" data-veille="pwa">
+            <span class="project-status status-done">Veille n°1 · mise à jour le 01/12/2026</span>
+            <h3>Progressive Web Apps</h3>
+            <p class="veille-question">Les PWA peuvent-elles remplacer les applications mobiles traditionnelles ?</p>
+
+            <p class="veille-sources-title">Sources principales</p>
+            <ul class="veille-sources">
+                <li><a href="https://web.dev/articles/what-are-pwas" target="_blank" rel="noopener">web.dev (Google) · Résultats : Twitter, Nikkei, Hulu</a><span>janv. 2020</span></li>
+                <li><a href="https://web.dev/articles/drive-business-success" target="_blank" rel="noopener">web.dev (Google) · PWA et réussite business</a><span>mai 2020</span></li>
+                <li><a href="https://webkit.org/?p=16993" target="_blank" rel="noopener">WebKit (Apple) · Web apps sur iOS 26</a><span>juin 2025</span></li>
+                <li><a href="https://developer.chrome.com/blog/install-element-ot" target="_blank" rel="noopener">Chrome for Developers · élément &lt;install&gt;</a><span>12 mai 2026</span></li>
+            </ul>
+
+            <button type="button" class="btn secondary veille-open">Voir le détail</button>
+        </article>
+
+        <article class="veille-card" data-veille="fhe">
+            <span class="project-status status-done">Veille n°2 · mise à jour le 01/12/2026</span>
+            <h3>Chiffrement homomorphe</h3>
+            <p class="veille-question">Peut-on traiter des données sans jamais avoir à les déchiffrer ?</p>
+
+            <p class="veille-sources-title">Sources principales</p>
+            <ul class="veille-sources">
+                <li><a href="https://csrc.nist.gov/projects/pec/fhe" target="_blank" rel="noopener">NIST · Programme FHE (Privacy-Enhancing Cryptography)</a><span>2026</span></li>
+                <li><a href="https://csrc.nist.gov/Presentations/2026/wpec2026-1a1" target="_blank" rel="noopener">NIST · WPEC 2026, FHE Benchmarking</a><span>26 oct. 2026</span></li>
+                <li><a href="https://machinelearning.apple.com/research/homomorphic-encryption" target="_blank" rel="noopener">Apple ML Research · Chiffrement homomorphe en production</a><span>oct. 2024</span></li>
+                <li><a href="https://linc.cnil.fr/sites/linc/files/2025-03/les_cles_pour_comprendre_la_cryptographie_dossier_linc.pdf" target="_blank" rel="noopener">CNIL (LINC) · Les clés pour comprendre la cryptographie</a><span>mars 2025</span></li>
+            </ul>
+
+            <button type="button" class="btn secondary veille-open">Voir le détail</button>
+        </article>
+
+    </div>
+</section>
+
+<dialog id="veille-dialog" class="veille-dialog" aria-labelledby="veille-dialog-title">
+    <div class="veille-dialog-bar">
+        <span id="veille-dialog-tag"></span>
+        <button type="button" id="veille-dialog-close" class="theme-toggle">Fermer</button>
+    </div>
+    <div class="veille-dialog-body" id="veille-dialog-body"></div>
+</dialog>
+
+<template id="veille-pwa">
+    <h3 id="veille-dialog-title">Progressive Web Apps</h3>
+    <p class="veille-question">Les PWA peuvent-elles remplacer les applications mobiles traditionnelles ?</p>
+
+    <h4>Chiffres à retenir</h4>
+    <div class="veille-stats">
+        <div><strong>−97 %</strong><span>de poids pour Twitter Lite, avec +65 % de pages vues par session</span><em>web.dev</em></div>
+        <div><strong>×2,3</strong><span>de trafic organique pour Nikkei, et +58 % d’abonnements</span><em>web.dev</em></div>
+        <div><strong>+103 %</strong><span>d’utilisateurs actifs par semaine sur le web mobile de Pinterest</span><em>Think with Google</em></div>
+        <div><strong>&gt; ×2</strong><span>de réservations pour les utilisateurs Weekendesk qui installent la PWA</span><em>web.dev</em></div>
+    </div>
+
+    <h4>L’essentiel</h4>
+    <ul class="veille-points">
+        <li><strong>Comment ça marche.</strong> Un manifeste (nom, icônes) et un service worker (cache, hors ligne, notifications) rendent un site installable. Un seul code pour tous les appareils.</li>
+        <li><strong>Chez les grandes entreprises.</strong> Twitter, Nikkei et Pinterest ont publié leurs gains. Microsoft propose Teams en PWA, que les administrateurs déploient par stratégies de groupe sur Edge et Chrome.</li>
+        <li><strong>L’installation change tout.</strong> Les utilisateurs qui installent la PWA sont les plus engagés : plus de réservations (Weekendesk), +9 % de rétention (Clipchamp).</li>
+        <li><strong>2025–2026 : la plateforme progresse.</strong> Depuis iOS 26, tout site ajouté à l’écran d’accueil s’ouvre en web app. Chrome et Edge testent l’élément &lt;install&gt; (mai 2026) et la Web Install API (Intent to Ship le 21 sept. 2026).</li>
+        <li><strong>Freins.</strong> Sur iOS tout passe par WebKit. En 2024, Apple a annoncé retirer les PWA de l’UE à cause du DMA, puis a fait marche arrière ; la Commission jugeait ce retrait ni requis ni justifié. L’accès au matériel reste plus limité que le natif.</li>
+    </ul>
+
+    <div class="veille-conclusion">
+        <h4>Ma conclusion</h4>
+        <p>
+            Pas un remplacement systématique, mais une vraie alternative pour les applications de contenu,
+            de gestion ou les outils internes. Le natif reste plus sûr pour les usages très liés au matériel
+            ou quand la visibilité sur les stores compte.
+        </p>
+        <p class="veille-link">
+            Esprit critique : ces chiffres datent de 2017–2020, sont publiés par les entreprises ou par l’équipe
+            Chrome de Google (qui promeut le web), et comparent surtout la PWA à l’ancien site mobile, pas à l’appli native.
+        </p>
+        <p class="veille-link">Lien avec mes projets : un outil interne comme ceux de mon stage serait un bon candidat à une PWA (déploiement sans store).</p>
+    </div>
+
+    <h4>Sources</h4>
+    <ul class="veille-source-list">
+        <li><span class="src-type">Officiel</span><a href="https://web.dev/articles/what-are-pwas" target="_blank" rel="noopener">web.dev (Google) · What are Progressive Web Apps?</a> — janv. 2020</li>
+        <li><span class="src-type">Officiel</span><a href="https://web.dev/articles/drive-business-success" target="_blank" rel="noopener">web.dev (Google) · How Progressive Web Apps can drive business success</a> — mai 2020</li>
+        <li><span class="src-type">Officiel</span><a href="https://web.dev/case-studies/clipchamp" target="_blank" rel="noopener">web.dev (Google) · Étude de cas Clipchamp</a> — déc. 2020</li>
+        <li><span class="src-type">Officiel</span><a href="https://www.thinkwithgoogle.com/_qs/documents/6758/pwas-the-future-of-the-mobile-web.pdf" target="_blank" rel="noopener">Think with Google · PWAs: the future of the mobile web (Nikkei, Pinterest)</a> — env. 2018</li>
+        <li><span class="src-type">Officiel</span><a href="https://learn.microsoft.com/microsoftteams/teams-progressive-web-apps" target="_blank" rel="noopener">Microsoft Learn · Teams Progressive Web Apps</a></li>
+        <li><span class="src-type">Officiel</span><a href="https://webkit.org/?p=16993" target="_blank" rel="noopener">WebKit (Apple) · News from WWDC25, Safari 26 beta</a> — juin 2025</li>
+        <li><span class="src-type">Officiel</span><a href="https://developer.chrome.com/blog/install-element-ot" target="_blank" rel="noopener">Chrome for Developers · Install web apps with the new HTML install element</a> — 12 mai 2026</li>
+        <li><span class="src-type">Officiel</span><a href="https://groups.google.com/a/chromium.org/d/msgid/blink-dev/dc40448e-61c3-468f-929c-b17bfa21771fn%40chromium.org" target="_blank" rel="noopener">Chromium blink-dev · Intent to Ship: Web Install API</a> — 21 sept. 2026</li>
+        <li><span class="src-type">Presse</span><a href="https://techcrunch.com/?p=2673309" target="_blank" rel="noopener">TechCrunch · Apple reverses decision about blocking web apps in the EU</a> — 2024</li>
+    </ul>
+</template>
+
+<template id="veille-fhe">
+    <h3 id="veille-dialog-title">Chiffrement homomorphe</h3>
+    <p class="veille-question">Peut-on traiter des données sans jamais avoir à les déchiffrer ?</p>
+
+    <h4>Chiffres à retenir</h4>
+    <div class="veille-stats">
+        <div><strong>128 bits</strong><span>de sécurité post-quantique pour les paramètres du Live Caller ID d’Apple (iOS 18)</span><em>Swift.org</em></div>
+        <div><strong>ε = 0,8</strong><span>garantie de confidentialité différentielle ajoutée à Enhanced Visual Search</span><em>Apple ML Research</em></div>
+        <div><strong>400+</strong><span>inscrits à l’atelier NIST WPEC 2026 (26–28 oct.), dont une journée sur le FHE</span><em>NIST</em></div>
+        <div><strong>mars 2026</strong><span>lancement du FHE Benchmarking Suite pour comparer les implémentations</span><em>NIST</em></div>
+    </div>
+
+    <h4>L’essentiel</h4>
+    <ul class="veille-points">
+        <li><strong>Le problème.</strong> Une donnée se chiffre au repos et en transit, mais il faut la déchiffrer pour la traiter. Le chiffrement homomorphe protège ce troisième état : le calcul.</li>
+        <li><strong>Le principe.</strong> Le client chiffre, le serveur calcule sur le chiffré et renvoie un résultat chiffré que seul le client déchiffre. Pour le NIST, le FHE permet de calculer n’importe quelle fonction sans connaître la clé secrète.</li>
+        <li><strong>En production chez Apple.</strong> Live Caller ID Lookup (iOS 18), Enhanced Visual Search dans Photos, identification d’appelants professionnels dans Mail. Les clés restent sur l’appareil : les serveurs ne peuvent pas déchiffrer la requête ni le résultat.</li>
+        <li><strong>Jamais seul.</strong> Même chez Apple, le chiffrement homomorphe est combiné à d’autres protections : confidentialité différentielle, relais pour masquer l’adresse IP, requêtes factices.</li>
+        <li><strong>Cadre et limites.</strong> Le NIST observe que le FHE est déployable mais que comparer les implémentations reste difficile, d’où le benchmark de 2026. Pas de norme finale : le travail se poursuit au NIST et à l’ISO/IEC.</li>
+    </ul>
+
+    <div class="veille-conclusion">
+        <h4>Ma conclusion</h4>
+        <p>
+            Oui, mais « sans jamais déchiffrer » ne veut pas dire « sans clé » : le résultat reste chiffré et
+            seul le détenteur de la clé peut le lire. C’est déjà utilisé à grande échelle pour des recherches
+            ciblées et privées, pas encore pour remplacer le traitement en clair en général.
+        </p>
+        <p class="veille-link">Lien avec mon parcours : un outil de plus pour la sécurité et la minimisation des données, en écho à mon MOOC RGPD de la CNIL.</p>
+    </div>
+
+    <h4>Sources</h4>
+    <ul class="veille-source-list">
+        <li><span class="src-type">Institution</span><a href="https://csrc.nist.gov/projects/pec/fhe" target="_blank" rel="noopener">NIST · Fully-Homomorphic Encryption (programme PEC)</a> — 2026</li>
+        <li><span class="src-type">Institution</span><a href="https://www.nist.gov/news-events/events/2026/10/wpec2026" target="_blank" rel="noopener">NIST · WPEC 2026, atelier sur la cryptographie de protection de la vie privée</a> — 26 au 28 oct. 2026</li>
+        <li><span class="src-type">Institution</span><a href="https://csrc.nist.gov/Presentations/2026/wpec2026-1a1" target="_blank" rel="noopener">NIST · FHE Benchmarking and Beyond</a> — 26 oct. 2026</li>
+        <li><span class="src-type">Institution</span><a href="https://linc.cnil.fr/sites/linc/files/2025-03/les_cles_pour_comprendre_la_cryptographie_dossier_linc.pdf" target="_blank" rel="noopener">CNIL (LINC) · Les clés pour comprendre la cryptographie</a> — mars 2025</li>
+        <li><span class="src-type">Institution</span><a href="https://cnil.fr/fr/les-pratiques-de-chiffrement-dans-linformatique-en-nuage-cloud-public" target="_blank" rel="noopener">CNIL · Les pratiques de chiffrement dans le cloud public</a></li>
+        <li><span class="src-type">Officiel</span><a href="https://machinelearning.apple.com/research/homomorphic-encryption" target="_blank" rel="noopener">Apple ML Research · Combining Machine Learning and Homomorphic Encryption</a> — 24 oct. 2024</li>
+        <li><span class="src-type">Officiel</span><a href="https://support.apple.com/122033" target="_blank" rel="noopener">Assistance Apple · About Enhanced Visual Search in Photos</a></li>
+        <li><span class="src-type">Officiel</span><a href="https://swift.org/blog/announcing-swift-homomorphic-encryption" target="_blank" rel="noopener">Swift.org (Apple) · Announcing Swift Homomorphic Encryption</a> — 2024</li>
+        <li><span class="src-type">Conférence</span><a href="https://iacr.org/submit/files/slides/2025/rwc/rwc2025/76/76_slides.pdf" target="_blank" rel="noopener">Apple à Real World Crypto 2025 · Deployment of Homomorphic Encryption at Scale</a> — 26 mars 2025</li>
+    </ul>
+</template>
+
 <section id="contact" class="section contact-section">
     <p class="section-label">Contact</p>
     <h2>Me contacter</h2>
@@ -648,6 +797,31 @@
     document.getElementById('viewer-close').addEventListener('click', () => viewer.close());
     viewer.addEventListener('click', e => { if (e.target === viewer) viewer.close(); });
     viewer.addEventListener('close', () => frame.removeAttribute('src'));
+    // Veilles technologiques : détail dans une fenêtre au clic sur une carte
+    (function () {
+        const dialog = document.getElementById('veille-dialog');
+        const body = document.getElementById('veille-dialog-body');
+        const tag = document.getElementById('veille-dialog-tag');
+
+        function openVeille(card) {
+            const tpl = document.getElementById('veille-' + card.dataset.veille);
+            if (!tpl) return;
+            body.replaceChildren(tpl.content.cloneNode(true));
+            tag.textContent = card.querySelector('.project-status').textContent;
+            body.scrollTop = 0;
+            dialog.showModal();
+        }
+
+        document.querySelectorAll('.veille-card').forEach(card => {
+            card.addEventListener('click', e => {
+                if (e.target.closest('a')) return;   // un lien de source s'ouvre normalement
+                openVeille(card);
+            });
+        });
+
+        document.getElementById('veille-dialog-close').addEventListener('click', () => dialog.close());
+        dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+    })();
 </script>
 
 </body>
