@@ -1,6 +1,7 @@
 import bibilyone from '../assets/img/bibilyone.jpg';
 import respirestat from '../assets/img/respirestat.png';
 
+// doc (facultatif) = lien vers la documentation, affiché en bouton sous la carte
 export const projects = [
     {
         status: 'Réalisé en stage',
@@ -38,6 +39,7 @@ export const projects = [
             'Clean URLs via .htaccess',
         ],
         tags: ['PHP', 'MySQL', 'JavaScript'],
+        doc: 'https://github.com/Lucxx/Bibilyone/blob/main/DOCUMENTATION.md',
     },
     {
         image: {
@@ -53,5 +55,18 @@ export const projects = [
             'Taux d\'évolution 2012 → 2017 du NO2, du PM10 et du PM2.5',
         ],
         tags: ['Java', 'POO', 'GitLab'],
+        doc: 'https://github.com/Lucxx/Respirestat/blob/main/DOCUMENTATION.md',
+    },
+    {
+        status: 'Projet pédagogique · en cours',
+        title: 'Laboratoire GSB',
+        description: "Application web de vente en ligne pour le laboratoire pharmaceutique Galaxy Swiss Bourdin : du cadrage du besoin jusqu'à la mise en production.",
+        features: [
+            'Catalogue des produits et fiche produit',
+            'Panier et passage de commande',
+            'Espace d\'administration : produits, stocks, commandes',
+        ],
+        tags: ['Web', 'E-commerce', 'Mode projet'],
+        doc: 'https://github.com/Lucxx/Laboratoire-Galaxy-Swiss-Bourdin-GSB-/blob/main/DOCUMENTATION.md',
     },
 ];

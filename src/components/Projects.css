@@ -105,6 +105,11 @@
     border-radius: 999px;
 }
 
+.projects__doc {
+    align-self: flex-start;
+    margin-top: 24px;
+}
+
 @media (max-width: 768px) {
     .projects__grid {
         grid-template-columns: 1fr;
