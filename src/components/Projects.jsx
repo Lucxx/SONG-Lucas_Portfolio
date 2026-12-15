@@ -25,6 +25,11 @@ function ProjectCard({ project }) {
             <div className="projects__tags">
                 {project.tags.map(t => <span className="projects__tag" key={t}>{t}</span>)}
             </div>
+            {project.doc && (
+                <a className="btn btn__primary projects__doc" href={project.doc} target="_blank" rel="noopener">
+                    Voir la documentation
+                </a>
+            )}
         </SpotlightCard>
     );
 }
