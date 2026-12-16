@@ -7,6 +7,6 @@ export const CV = {
 };
 
 export const TABLEAU_E5 = {
-    src: `${base}assets/SONG Lucas-EPREUVE E5 TABLEAU DE SYNTHESE - BTS SIO 2026.pdf`,
+    src: `${base}assets/SONG_Lucas-E5_Tableau_de_synthese_BTS_SIO_2026.pdf`,
     title: 'Tableau de synthèse E5',
 };

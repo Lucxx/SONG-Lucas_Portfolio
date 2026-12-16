@@ -60,38 +60,43 @@ export const realisations = [
     {
         title: "Projet BibiLyone - Développement d'un site web de bibliothèque en PHP, MySQL, HTML, CSS et JavaScript (Cahier des charges, base de données, code source GitLab).",
         date: '29/10/2025 au 28/02/2026',
-        checks: [2, 3, 4],
+        checks: [0, 1, 2, 3, 4],
     },
     {
         title: "Projet RespireStat - Conception d'une architecture objet et développement d'algorithmes de calcul en Java (Documentation technique, code source GitLab).",
         date: '14/03/2026 au 14/04/2026',
-        checks: [3, 4],
+        checks: [1, 3, 4],
+    },
+    {
+        title: "Portfolio professionnel - Conception et déploiement de mon site portfolio en React (Vite) sur GitHub Pages, présentant mes projets, mon stage et leur documentation (code source GitHub).",
+        date: '09/12/2026 au 16/12/2026',
+        checks: [2, 4, 5],
+    },
+    {
+        title: "Projet Laboratoire GSB - Conception et développement d'une application web e-commerce en React pour le laboratoire GSB : connexion, catalogue, panier (documentation, code source GitHub).",
+        date: '14/10/2026 au (en cours)',
+        checks: [0, 2, 3],
     },
     { group: 'Réalisations en milieu professionnel en cours de première année' },
     {
         title: "Conception d'un outil automatisé via Sellenium pour récupérer les informations des produits sur Seller AMP",
         date: 'du 27/04/26 au 04/05/26',
-        checks: [0, 5],
+        checks: [1, 5],
     },
     {
         title: "Développement d'un outil central de gestion des stocks réunissant plusieurs marketplace ensemble",
         date: 'du 05/05/26 au 15/05/26',
-        checks: [0, 4],
-    },
-    {
-        title: 'Outil central de gestion des stocks multi-marketplaces',
-        date: '05/05/26 au 15/05/26',
-        checks: [0, 4, 5],
+        checks: [1, 4],
     },
     {
         title: "Développement et maintenance de solutions applicatives : développement et débogage du pipeline Python d'analyse de rentabilité Amazon FBA (correction des incohérences de statuts, du calcul ROI, du parsing des fees API)",
         date: 'du 16/05/26 au 10/06/26',
-        checks: [4],
+        checks: [1, 4],
     },
     {
         title: 'Gestion des bases de données : conception et exploitation de la base MySQL centralisant les données de 8100 produits sur 16 marketplaces Amazon',
         date: 'du 16/05/26 au 10/06/26',
-        checks: [0],
+        checks: [0, 4],
     },
     {
         title: "Réalisation de tests et validation des solutions : création d'un script de test autonome pour valider les appels API (catalog et fees) sur un produit unique, avec affichage détaillé des requêtes et réponses",
@@ -101,7 +106,7 @@ export const realisations = [
     {
         title: "Collaboration dans un projet informatique : intégration dans l'équipe pour faire évoluer un outil existant, échanges itératifs avec le responsable pour ajuster les besoins (multi-marketplaces, formats de sortie, performance)",
         date: 'du 16/05/26 au 10/06/26',
-        checks: [3],
+        checks: [1, 3],
     },
     { group: 'Réalisations en milieu professionnel en cours de seconde année' },
 ];
