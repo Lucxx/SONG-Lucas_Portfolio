@@ -8,7 +8,7 @@ export default function Stage() {
         <Section id="stage" label="Expérience professionnelle" title="Stage chez METM">
             <div className="stage__card">
                 <h3 className="stage__job">Développeur Python / Automatisation e-commerce</h3>
-                <p className="stage__date">27 Avril 2026 - 26 Juin 2026</p>
+                <p className="stage__date">27 Avril 2026 - 10 Juin 2026</p>
 
                 <p className="stage__text">
                     METM est une entreprise spécialisée dans le e-commerce qui fait du reconditionnement et revente de matériel informatique en ligne sur les places de marché internationales (Amazon, Cdiscount, Back Market, eBay).

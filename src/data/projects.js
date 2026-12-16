@@ -1,5 +1,6 @@
 import bibilyone from '../assets/img/bibilyone.jpg';
 import respirestat from '../assets/img/respirestat.png';
+import gsb from '../assets/img/GSB.png';
 
 // doc (facultatif) = lien vers la documentation, affiché en bouton sous la carte
 export const projects = [
@@ -58,6 +59,10 @@ export const projects = [
         doc: 'https://github.com/Lucxx/Respirestat/blob/main/DOCUMENTATION.md',
     },
     {
+        image: {
+            src: gsb, width: 1272, height: 567,
+            alt: "Page d'accueil du Laboratoire GSB : catalogue de médicaments pour les professionnels de santé, avec bouton de connexion",
+        },
         status: 'Projet pédagogique · en cours',
         title: 'Laboratoire GSB',
         description: "Application web de vente en ligne pour le laboratoire pharmaceutique Galaxy Swiss Bourdin : du cadrage du besoin jusqu'à la mise en production.",
