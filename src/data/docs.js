@@ -2,7 +2,7 @@
 const base = import.meta.env.BASE_URL;
 
 export const CV = {
-    src: `${base}assets/CV_Lucas_Song.pdf`,
+    src: `${base}assets/CV_Lucas_Song (1).pdf`,
     title: 'Mon CV',
 };
 

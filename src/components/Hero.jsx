@@ -29,7 +29,7 @@ export default function Hero({ onOpenPdf }) {
 
                 <div className="hero__buttons hero__docs">
                     <button type="button" className="btn" onClick={() => onOpenPdf(CV)}>Voir mon CV</button>
-                    <a href={CV.src} className="btn" download="CV_Lucas_Song.pdf">Télécharger mon CV</a>
+                    <a href={CV.src} className="btn" download="CV_Lucas_Song (1).pdf">Télécharger mon CV</a>
                 </div>
 
                 <div className="hero__socials">
